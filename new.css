@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*body*/
+.contain {
+    display: flex;
+    justify-content: space-between;
+}
+.menu .li {
+    display: inline;
+    text-decoration: none;
+    word-spacing: 2px;
+    text-decoration: none;
+    margin: 5px;
+}
+.li a{
+    color: black;
+    text-decoration: none;
+
+}
+.p {
+    background-color: rgba(255, 68, 0, 0.74);
+    margin: 20px;
+    color: #fff;
+}
+.centre{
+    background-color: rgba(252, 83, 21, 0.825);
+    padding: 50px;
+    margin: 40px;
+    border-radius: 20px;
+    word-spacing: 10px;
+    color: #fff;
+    text-align: center;
+}
+.image{
+    margin: 0px;
+}
+.mache{
+    background-color: black;
+    color: white;
+    letter-spacing: 2px;
+}
+.pro{
+    padding: 50px;
+    margin: 30px 0;
+    background-color: rgba(255, 166, 0, 0.432);
+    padding-bottom: 50px;
+    border-radius: 50px;
+}
+/*image*/
+.foot{
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    margin-left: 50px;
+    padding-top: 20px;
+}
+.haut {
+    margin-left: 50px;
+    padding-top: 40px;
+}
+.haut p {
+    border: 1px solid black;
+    padding-top: 10px; 
+}
+.text{
+    padding-top: 100px;
+}
+.text p{
+    border: 1px solid black;
+    padding: 10px;
+}
+.vous{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+.solution{
+    background-color: orangered;
+    padding: 50px;
+    margin: 30px;
+    color: #fff;
+    border-radius: 20px;
+}
+.solution h1 {
+    background-color: black;
+    text-align: center;
+}
+.solution h1 {
+padding: 10px;
+    
+}
+.ul li {
+    margin-left: 40px;
+    border: 1px solid orangered;
+    padding: 10px;
+
+
+}
+.img{
+    margin-left: 400px;
+}
+.res{
+    background-color: #fff;
+    text-align: center;
+    color: orangered;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.la{
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    
+}
+.h2{
+    margin: 20px; 
+}
+.l{
+    background-color: bisque;
+    border-radius: 20px;
+    padding-right: 30px;
+    padding-left: 5px;
+    justify-content: right;
+}
+.a{
+    background-color: bisque;
+    border-radius: 20px;
+    justify-content: left;
+}
